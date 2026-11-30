@@ -1,0 +1,47 @@
+# Vendored SDK checkout (HiSpark/fbb_ws63) — large, already a git repo of its
+# own. Clone/update it separately; never commit it here.
+/sdk/
+
+# Build artifacts (if anything is built outside sdk/)
+/build/
+/output/
+*.elf
+*.fwpkg
+*.bin
+*.map
+*.o
+*.a
+
+# Local Kconfig leftovers / SDK build state
+sdkconfig
+sdkconfig.old
+.config
+
+# Toolchain / fbb local state (machine-specific)
+.hs-fbb/
+.hispark/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets / local config
+.env
+*.local
+
+# Logs and scratch
+*.log
+/tmp/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS noise
+.DS_Store
+.Trash-*/
+.workbuddy/
