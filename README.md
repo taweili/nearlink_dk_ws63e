@@ -57,3 +57,7 @@ re-identify the port after re-plugging.
 - [fbb_ws63 SDK repo](https://gitcode.com/HiSpark/fbb_ws63)
 - [Board selection & schematics](https://docs.hisilicon.com/projects/fbb_ws63/master/get-started/board-introduction.html)
 - More in [`notes/resources.md`](notes/resources.md)
+
+## License
+
+GPL-3.0-only. See [`LICENSE`](LICENSE) for the full text.
