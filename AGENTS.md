@@ -4,6 +4,9 @@ Notes for AI agents working in this repo: a host-side research + development
 bench for the **HiHope NearLink_DK_WS63E** (WS63E SoC; Wi-Fi 6 / BLE 5.2 /
 SparkLink LE combo, plus radar motion sensing).
 
+- `examples/` — board samples named `NN_<name>`; `install.sh` copies them into
+  the SDK sample tree (prefix stripped) and registers them. See
+  [`examples/README.md`](examples/README.md).
 - `notes/` — **canonical research**. Board specs, peripheral/demo inventory,
   verified Linux environment, OpenHarmony route, resource links. Start at
   [`notes/README.md`](notes/README.md).
@@ -48,6 +51,7 @@ Build from `sdk/src`, never the repo root.
 | Paths with spaces/non-ASCII | Avoid for SDK/build dirs; official requirement. |
 | `build.py` vs `fbb` | Always prefer `fbb build/config/menuconfig`. Raw `python build.py …` works but bypasses env activation. |
 | Vendor demos | `vendor/HiHope_NearLink_DK_WS63E_V03/demo/*` are source drops: copy into `src/application/samples/peripheral/<name>` and register in its `CMakeLists.txt`/`Kconfig`. Generic samples under `src/application/samples/` build directly. |
+| Sample registration | The CMake `add_subdirectory_if_exist(...)` block must be **before** the peripheral CMakeLists' final `set(SOURCES "${SOURCES}" PARENT_SCOPE)` line; after it the source is silently dropped. `examples/install.sh` handles this. |
 | Git LFS | Only two Matter-target `.a` files use it; not needed for `ws63-liteos-app`. `git-lfs` isn't installed. |
 | Radar | Needs Wi-Fi started (STA/AP) and, for sane results, the external IPEX radar antenna (kit may not include one). |
 

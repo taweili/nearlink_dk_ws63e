@@ -14,6 +14,7 @@ buzzer and a CH341 USB-UART console.
 
 | Path | Purpose |
 | --- | --- |
+| [`examples/`](examples/README.md) | Board-specific samples (`NN_name`) installed into the SDK by `install.sh`; starts with `01_hello_world` |
 | [`notes/`](notes/README.md) | **Canonical research** — board specs/peripherals/demos, the verified Linux dev environment, the OpenHarmony alternative route, resource links |
 | `sdk/` | Vendored `HiSpark/fbb_ws63` SDK checkout (git-ignored; clone/update separately) |
 | [`AGENTS.md`](AGENTS.md) | Agent-facing operations: environment, non-obvious traps, build/flash/monitor commands |

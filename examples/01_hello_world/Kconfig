@@ -1,0 +1,18 @@
+#===============================================================================
+# @brief    Local options for the hello_world example.
+# SPDX-License-Identifier: GPL-3.0-only
+#
+# Copied into the SDK as
+#   <sdk>/src/application/samples/peripheral/hello_world/Kconfig
+# and pulled in by the peripheral Kconfig (see README.md / install.sh).
+# The gate symbol SAMPLE_SUPPORT_HELLO_WORLD is defined by the parent
+# Kconfig, exactly like the built-in samples.
+#===============================================================================
+config HELLO_WORLD_PRINT_PERIOD_MS
+    int
+    prompt "Hello World print period (ms)."
+    default 1000
+    range 100 10000
+    depends on SAMPLE_SUPPORT_HELLO_WORLD
+    help
+        Period between "hello world from NearLink_DK_WS63E" messages.
